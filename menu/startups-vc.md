@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Startups & VC
+redirect_from:
+  - /menu/startupVC
 ---
 Here is a list of blog posts with a Startup or VC topics.
 

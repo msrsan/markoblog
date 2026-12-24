@@ -11,12 +11,12 @@ title: Home
   </h1>
   {% if post.imagehome.name %}
   <div class="thumbnail-container">
-    <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.imagehome.name}}" alt="{{ post.imagehome.alt }}"></a>
+    <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.imagehome.name}}" alt="{{ post.imagehome.alt | default: post.title | escape }}"></a>
   </div>
   {% else %}
       {% if post.imagehome %}
       <div class="thumbnail-container">
-        <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.imagehome}}"></a>
+        <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.imagehome}}" alt="{{ post.title | escape }}"></a>
       </div>
       {% endif %}
   {% endif %}

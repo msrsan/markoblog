@@ -1,6 +1,9 @@
 ---
 layout: page
 title: Doing
+redirect_from:
+  - /menu/productivity
+  - /menu/growth
 ---
 Posts on managing people and running things — hiring, delegating, ownership, and the craft of getting things done.
 
