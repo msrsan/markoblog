@@ -5,7 +5,7 @@ author: "Marko Srsan"
 categories: startups-vc
 tags: SDR, sales development representative
 image: 
- name: cringecoldoutreachmessage.png
+ path: /assets/img/cringecoldoutreachmessage.png
  alt: Message I received
 imagehome: 
  name: cringecoldoutreachmessage_home.png

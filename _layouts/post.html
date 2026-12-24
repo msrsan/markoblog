@@ -6,12 +6,8 @@ layout: default
   {{ page.title }}
 </h1>
 
-{% if page.image.name %}
-  <img src="{{ site.github.url }}/assets/img/{{ page.image.name }}" alt="{{ page.image.alt | default: page.title | escape }}">
-{% else %}
-    {% if page.image %}
-        <img src="{{ site.github.url }}/assets/img/{{ page.image }}" alt="{{ page.title | escape }}">
-    {% endif %}
+{% if page.image.path and page.image.path != site.default_image %}
+  <img src="{{ site.github.url }}{{ page.image.path }}" alt="{{ page.image.alt | default: page.title | escape }}">
 {% endif %}
 
 {{ content }}
@@ -30,7 +26,7 @@ layout: default
   {% if page.author %}
     {{ page.author }}
   {% else %}
-    {{ site.author }}
+    {{ site.author.name }}
   {% endif %}
 </span>
 

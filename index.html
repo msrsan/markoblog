@@ -6,9 +6,9 @@ title: Home
 
 {% for post in paginator.posts %}
 <div class="posts">
-  <h1>
+  <h2>
     <a href="{{ site.github.url }}{{ post.url }}">{{ post.title }}</a>
-  </h1>
+  </h2>
   {% if post.imagehome.name %}
   <div class="thumbnail-container">
     <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.imagehome.name}}" alt="{{ post.imagehome.alt | default: post.title | escape }}"></a>

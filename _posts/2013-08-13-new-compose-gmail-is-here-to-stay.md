@@ -4,7 +4,8 @@ title: "Gmail just *New-Composed* me!"
 author: "Marko Srsan"
 categories: doing
 tags: [productivity,gmail,email]
-image: gmailcompose1.jpg
+image:
+  path: /assets/img/gmailcompose1.jpg
 imagehome: gmailcompose1_home.png
 description: One of the most used services, Gmail, is changing and making me do things in a way that I do not want to.
 tumblr_url: http://msrsan.tumblr.com/post/58186972563/new-compose-gmail-is-here-to-stay

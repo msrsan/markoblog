@@ -42,6 +42,24 @@ h1 a {
   text-decoration: none;
 }
 
+/* Post titles on the home page and the related-posts heading are h2, styled like h1 */
+.posts h2,
+.related h2,
+.page h2 {
+  font-size: 1.5rem;
+  margin: 0.67em 0;
+}
+
+.posts h2 a {
+  text-decoration: none;
+}
+
+/* The masthead is an h1 on the home page only; keep it the size of the h3 used elsewhere */
+h1.masthead-title {
+  font-size: 1.17em;
+  margin: 1em 0;
+}
+
 h1, h2, h3, h4, h5, h6 {
   font-family: "Quattrocento Sans", sans-serif;
   color: darkorange /* #333 */; 

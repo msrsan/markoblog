@@ -4,7 +4,8 @@ title: "Seedcamp Zagreb 2012"
 author: "Marko Srsan"
 categories: startups-vc
 tags: [Seedcamp,Zagreb,accelerator]
-image: seedcamp.jpg
+image:
+  path: /assets/img/seedcamp.jpg
 imagehome: seedcamp_home.png
 youtubeId: kBnJnXq4YQ8
 description: After a succesful event in Ljubljana a year before, Seedcamp came and met the regional startups in Zagreb in 2012.

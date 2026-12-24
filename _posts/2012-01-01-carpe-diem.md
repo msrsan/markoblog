@@ -4,7 +4,8 @@ title: "Carpe Diem"
 author: "Marko Srsan"
 categories: chill
 tags: [NewYear,carpediem,joke]
-image: carpediem.gif
+image:
+  path: /assets/img/carpediem.gif
 imagehome: carpediem_home.png
 description: 2012 is here. Make the most of it!
 tumblr_url: http://msrsan.tumblr.com/post/15126135679/carpe-diem

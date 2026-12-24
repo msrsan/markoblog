@@ -4,7 +4,8 @@ title: "TechBikers 2015 (Paris - London) - Tomorrow"
 author: "Marko Srsan"
 categories: chill
 tags: [TechBikers,cycling,charity]
-image: techbikers3_1.jpg
+image:
+  path: /assets/img/techbikers3_1.jpg
 imagehome: techbikers3_1_home.png
 description: Tomorrow is a big day - I finally embark on the Paris to London bike ride with Techbikers.
 Medium URL: https://medium.com/@msrsan/techbikers-2015-paris-london-tomorrow-fed1ace0cd9b

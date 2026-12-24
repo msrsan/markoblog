@@ -4,7 +4,6 @@ title: "Thank You .. not!"
 author: "Marko Srsan"
 categories: startups-vc
 tags: [SocialMedia,Recommendation,GaryVaynerchuk]
-image:
 imagehome: 
 description: The customer is always right. Customer experience should always be your priority. Here is an example.
 tumblr_url: http://msrsan.tumblr.com/post/19643103210/thank-you-not

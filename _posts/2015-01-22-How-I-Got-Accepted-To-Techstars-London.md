@@ -4,7 +4,8 @@ title: "How I Got Accepted To Techstars London (For The Associate Role)"
 author: "Marko Srsan"
 categories: startups-vc
 tags: [Techstars,Associate,VC]
-image: howIgotacceptedintotechstars.png
+image:
+  path: /assets/img/howIgotacceptedintotechstars.png
 imagehome: howIgotacceptedintotechstars_home.png
 description: Finally, I am in. Read the inside story about how I got accepted to be a part Techstars London 2014 Winter class.
 Medium URL: https://medium.com/@msrsan/how-i-got-accepted-to-techstars-london-40f27b325e29

@@ -4,7 +4,8 @@ title: "Seed the Future Report: A Deep Dive into European Early-Stage Tech Start
 author: "Marko Srsan"
 categories: startups-vc
 tags: [Europe,startups,London,activity]
-image: earlystagefundraisingreport.png
+image:
+  path: /assets/img/earlystagefundraisingreport.png
 imagehome: earlystagefundraisingreport_home.png
 description: Early Stage Technology investment in Europe increases four-fold in just three years - with fintech and medtech leading!
 youtubeId: wX_RCiZPIUM

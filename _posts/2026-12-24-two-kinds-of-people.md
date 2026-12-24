@@ -6,7 +6,7 @@ description: "RIP Clint Eastwood."
 categories: chill
 tags: [movies, western, clint-eastwood]
 image:
- name: twokindsofpeople.jpg
+ path: /assets/img/twokindsofpeople.jpg
  alt: Blondie and Tuco at Sad Hill cemetery
 imagehome:
  name: twokindsofpeople_home.png

@@ -4,7 +4,8 @@ title: "Hello World"
 author: "Marko Srsan"
 categories: chill
 tags: [welcome,blogpost,website]
-image: helloworld.png
+image:
+  path: /assets/img/helloworld.png
 imagehome: helloworld_home.png
 description: Hello World! This is where my personal website and my small part of the Internet will be based. Welcome!
 crosspost_to_medium: false

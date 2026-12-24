@@ -4,7 +4,8 @@ title: "SOPA Aftermath"
 author: "Marko Srsan"
 categories: startups-vc
 tags: [Internet,startup,tech]
-image: sopaaftermath.jpg
+image:
+  path: /assets/img/sopaaftermath.jpg
 imagehome: sopaaftermath_home.png
 description: SOPA victory after the blackout. 
 tumblr_url: http://msrsan.tumblr.com/post/16110268262/sopa-aftermath
