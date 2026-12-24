@@ -5,6 +5,12 @@ author: "Marko Srsan"
 description: "RIP Clint Eastwood."
 categories: chill
 tags: [movies, western, clint-eastwood]
+image:
+ name: twokindsofpeople.jpg
+ alt: Blondie and Tuco at Sad Hill cemetery
+imagehome:
+ name: twokindsofpeople_home.png
+ alt: Blondie and Tuco at Sad Hill cemetery
 youtubeId1: xTEy-pA3Exo
 ---
 
