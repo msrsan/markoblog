@@ -62,12 +62,12 @@ h1.masthead-title {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: "Quattrocento Sans", sans-serif;
-  color: #b45309; 
+  color: #e06c00; 
 }
 
 a {
   text-decoration: underline;
-  color: #b45309;
+  color: #e06c00;
 }
 
 a:hover {
@@ -262,7 +262,7 @@ hr {
 }
 
 .menu-content a {
-  color: #b45309;
+  color: #e06c00;
   font-size: 1rem;
   padding-right: 10px;
 }
