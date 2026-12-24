@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "There are two kinds of people in this world"
+title: "There's two kinds of people in this world"
 author: "Marko Srsan"
 description: "RIP Clint Eastwood."
 categories: chill
