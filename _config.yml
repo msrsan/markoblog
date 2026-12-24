@@ -22,7 +22,7 @@ plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-t
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
 title:		           'Marko Srsan'
-description:	       ' _____  per aspera ad astra'
+description:	       'per aspera ad astra'
 url:                   'https://msrsan.com'
 author:                'Marko Srsan'
 
