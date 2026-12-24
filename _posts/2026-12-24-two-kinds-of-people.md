@@ -5,10 +5,10 @@ author: "Marko Srsan"
 description: "RIP Clint Eastwood."
 categories: chill
 tags: [movies, western, clint-eastwood]
-youtubeId1: Xi00WulufJk
+youtubeId1: xTEy-pA3Exo
 ---
 
-There are two kinds of people in this world. Those with loaded guns and those who dig. You dig.
+In this world, there's two kinds of people. Those with loaded guns and those who dig. You dig.
 
 {% include youtubePlayer.html id=page.youtubeId1 %}
 
