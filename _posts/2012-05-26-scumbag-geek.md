@@ -4,7 +4,8 @@ title: "Scumbag geek"
 author: "Marko Srsan"
 categories: chill
 tags: [Marko,photo,cool]
-image: ScumbagGeek.jpg
+image:
+  path: /assets/img/ScumbagGeek.jpg
 imagehome: scumbaggeek_home.png
 youtubeId: SKWfnO7fhQM
 description: Not much to say here. A photo of a geek.

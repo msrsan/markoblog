@@ -4,7 +4,8 @@ title: "Focus on Your Core"
 author: "Marko Srsan"
 categories: doing
 tags: [core,conversation,interview,skills,clasification,benefit,thinking]
-image: core.png
+image:
+  path: /assets/img/core.png
 imagehome: core_home.png
 description: With limited time and space, not focusing exclusively on your core can be costly by steering the conversation away.
 crosspost_to_medium: false

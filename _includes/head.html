@@ -1,5 +1,8 @@
 <head>
 
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>
     {% if page.title == "Home" %}
       {{ site.title }} | {{ site.description }}
@@ -7,9 +10,6 @@
       {{ page.title }} | {{ site.title }}
     {% endif %}
   </title>
-
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta charset="utf-8">
 
   <link rel="stylesheet" href="{{ site.github.url }}/assets/css/main.css">
   <link rel="stylesheet" href="{{ site.github.url }}/assets/css/syntax.css">
@@ -31,7 +31,22 @@
   <!-- Google Analytics -->
   {% include analytics.html %}
 
-  <!-- Use Jekyll SEO plugin -->
-  {% seo %}
+  <!-- Use Jekyll SEO plugin (title=false: the <title> above is the only title tag) -->
+  {% seo title=false %}
+
+  {% if page.url == "/" or page.url == "/about" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ site.url | jsonify }},
+    "image": {{ site.default_image | prepend: site.url | jsonify }},
+    "jobTitle": "COO",
+    "worksFor": { "@type": "Organization", "name": "Memgraph", "url": "https://memgraph.com" },
+    "sameAs": {{ site.social.links | jsonify }}
+  }
+  </script>
+  {% endif %}
 
 </head>

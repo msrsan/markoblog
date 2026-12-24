@@ -4,7 +4,8 @@ title: "Help - Hiring associates for Techstars London!"
 author: "Marko Srsan"
 categories: startups-vc
 tags: [techstars,associates,accelerator]
-image: hiringassociates_1.jpg
+image:
+  path: /assets/img/hiringassociates_1.jpg
 imagehome: hiringassociates_home.png
 description: Associates are people that come in for the duration of the Program and work closely with 10 companies Techstars selected.
 youtubeId: _fHyoD25UPg

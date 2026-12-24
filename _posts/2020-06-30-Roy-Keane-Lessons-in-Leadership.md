@@ -5,7 +5,7 @@ author: "Marko Srsan"
 categories: doing
 tags: leadership, football, roy keane, manchester united
 image: 
- name: roykeane.jpeg
+ path: /assets/img/roykeane.jpeg
  alt: Roy Keane
 imagehome:
  name: roykeane_home.png

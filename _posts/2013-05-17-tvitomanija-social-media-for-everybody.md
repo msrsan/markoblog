@@ -4,7 +4,8 @@ title: "Tvitomanija - social media for everybody"
 author: "Marko Srsan"
 categories: startups-vc
 tags: [startup,socialmedia,community]
-image: tvitomanija.jpg
+image:
+  path: /assets/img/tvitomanija.jpg
 imagehome: tvitomanija_home.png
 description: Tvitomanija is the best social media conference in South East Europe that gathered social media geeks across the region.
 tumblr_url: http://msrsan.tumblr.com/post/50642971691/tvitomanija

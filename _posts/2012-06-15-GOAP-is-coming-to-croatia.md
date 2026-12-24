@@ -4,7 +4,8 @@ title: "#GOAP is coming to Croatia!"
 author: "Marko Srsan"
 categories: startups-vc
 tags: [startup,500Startups,DaveMcClure]
-image: goap.jpg
+image:
+  path: /assets/img/goap.jpg
 imagehome: goap_home.png
 description: Geeks are coming, get your pitches ready and slide decks polished! 
 tumblr_url: http://msrsan.tumblr.com/post/25155626467/goap-croatia

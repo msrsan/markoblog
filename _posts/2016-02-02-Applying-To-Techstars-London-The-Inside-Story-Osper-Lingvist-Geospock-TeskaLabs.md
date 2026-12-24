@@ -4,7 +4,8 @@ title: "Applying To Techstars London: the inside story from Osper, Lingvist, Geo
 author: "Marko Srsan"
 categories: startups-vc
 tags: [Techstars,Application,Startups]
-image: applyingtotechstars_1.jpeg
+image:
+  path: /assets/img/applyingtotechstars_1.jpeg
 imagehome: applyingtotechstars_1_home.png
 description: With thousands of companies applying to the program each year, here is the story from 4 of Techstars London alumni.
 Medium URL: https://medium.com/@msrsan/applying-to-techstars-london-the-inside-story-from-osper-lingvist-geospock-and-teskalabs-f7db229f1d91

@@ -4,7 +4,8 @@ title: "JOBS Act - What changes in the VC world"
 author: "Marko Srsan"
 categories: startups-vc
 tags: [startup,VC,crowdfunding]
-image: jobsact.jpg
+image:
+  path: /assets/img/jobsact.jpg
 imagehome: jobsact_home.png
 description: JOBS act is coming to life to help companies fundraise easier.
 tumblr_url: http://msrsan.tumblr.com/post/63365612003/jobs-act-change-vc-world-part-i

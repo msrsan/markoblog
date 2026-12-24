@@ -4,7 +4,8 @@ title: "Techstars London 2018"
 author: "Marko Srsan"
 categories: startups-vc
 tags: [startups,London,techstars]
-image: techstarslondon2018.png
+image:
+  path: /assets/img/techstarslondon2018.png
 imagehome: techstarslondon2018_home.png
 description: Techstars London 2018 ended 3 weeks ago. This is what happened.
 youtubeId: os7wzC43agI

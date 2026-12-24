@@ -4,7 +4,6 @@ title: "Greatest Vines of 2013"
 author: "Marko Srsan"
 categories: chill
 tags: [Vine,video,fun]
-image: 
 imagehome: 
 description: 6 second videos with deep context and cultural familiarity have become popular - here are the top ones from 2013.
 youtubeId: TJI8SE7mjUI

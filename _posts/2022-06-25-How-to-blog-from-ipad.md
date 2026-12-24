@@ -5,7 +5,7 @@ author: "Marko Srsan"
 categories: doing
 tags: blogging, iPad, paperless
 image: 
- name: ipadblogging.png
+ path: /assets/img/ipadblogging.png
  alt: How to blog from iPad without a terminal
 imagehome: 
  name: ipadblogging_home.png

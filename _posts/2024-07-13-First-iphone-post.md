@@ -5,7 +5,7 @@ author: "Marko Srsan"
 categories: doing
 tags: iphone
 image: 
- name: iphoneblogging.jpg
+ path: /assets/img/iphoneblogging.jpg
  alt: How to blog from iphone
 imagehome: 
  name: iphoneblogging_home.png

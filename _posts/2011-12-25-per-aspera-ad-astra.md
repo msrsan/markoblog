@@ -4,7 +4,8 @@ title: "Per aspera ad astra"
 author: "Marko Srsan"
 categories: chill
 tags: [Values,Life,PerAsperaAdAstra]
-image: perasperaadastra.png
+image:
+  path: /assets/img/perasperaadastra.png
 imagehome: perasperaadastra_home.png
 description: Work, problem, solution, perseverance, iteration, work, problem, solution, success. 
 tumblr_url: http://msrsan.tumblr.com/post/14768234263/per-aspera-ad-astra

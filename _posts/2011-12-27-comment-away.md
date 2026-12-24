@@ -4,7 +4,6 @@ title: "Comment Away"
 author: "Marko Srsan"
 categories: chill
 tags: [comments,productivity,website]
-image:
 imagehome: 
 description: Let's get the trolls involved.
 tumblr_url: http://msrsan.tumblr.com/post/14862985994/comment-away
