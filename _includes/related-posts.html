@@ -1,23 +1,41 @@
+{% comment %}
+  Up to three related posts: first posts sharing a tag, then posts from the
+  same category. The section is left out when nothing is found.
+{% endcomment %}
+{% assign related_urls = page.url | split: '|' %}
+{% assign related_posts = '' | split: '' %}
+
+{% for tag in page.tags %}
+  {% for mypost in site.tags[tag] %}
+    {% unless related_urls contains mypost.url %}
+      {% assign related_urls = related_urls | push: mypost.url %}
+      {% assign related_posts = related_posts | push: mypost %}
+    {% endunless %}
+  {% endfor %}
+{% endfor %}
+
+{% if related_posts.size < 3 %}
+  {% for category in page.categories %}
+    {% for mypost in site.categories[category] %}
+      {% unless related_urls contains mypost.url %}
+        {% assign related_urls = related_urls | push: mypost.url %}
+        {% assign related_posts = related_posts | push: mypost %}
+      {% endunless %}
+    {% endfor %}
+  {% endfor %}
+{% endif %}
+
+{% if related_posts.size > 0 %}
 <div class="related">
   <h2>{{ site.data.settings.related_posts }}</h2>
-  {% assign listed_posts_urls = page.url | split: ' ' %}
   <ul class="related-posts">
-    {% for tag in page.tags %}
-      {% for mypost in site.tags[tag] limit:3 %}
-        {% if listed_posts_urls contains mypost.url %}
-        {% else %}
-          <li>
-            <h3>
-              <a href="{{ site.github.url }}{{ mypost.url }}">
-                {{ mypost.title }}
-                <!--<img src="{{ site.url }}{{ site.baseurl }}/images/{{ mypost.image.teaser }}">-->
-                <!--<small>{{ mypost.date | date: "%B %-d, %Y" }}</small>-->
-              </a>
-            </h3>
-          </li>
-          {% assign listed_posts_urls = listed_posts_urls | push: mypost.url %}
-        {% endif %}
-      {% endfor %}
+    {% for mypost in related_posts limit:3 %}
+      <li>
+        <h3>
+          <a href="{{ site.github.url }}{{ mypost.url }}">{{ mypost.title }}</a>
+        </h3>
+      </li>
     {% endfor %}
   </ul>
 </div>
+{% endif %}
