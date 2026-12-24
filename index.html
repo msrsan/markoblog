@@ -11,18 +11,20 @@ title: Home
   </h2>
   {% if post.imagehome.name %}
   <div class="thumbnail-container">
-    <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.imagehome.name}}" alt="{{ post.imagehome.alt | default: post.title | escape }}"></a>
+    <a href="{{ site.github.url }}{{ post.url }}"><img {% unless forloop.first %}loading="lazy" {% endunless %}src="{{ site.github.url }}/assets/img/{{ post.imagehome.name}}" alt="{{ post.imagehome.alt | default: post.title | escape }}"></a>
   </div>
   {% else %}
       {% if post.imagehome %}
       <div class="thumbnail-container">
-        <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.imagehome}}" alt="{{ post.title | escape }}"></a>
+        <a href="{{ site.github.url }}{{ post.url }}"><img {% unless forloop.first %}loading="lazy" {% endunless %}src="{{ site.github.url }}/assets/img/{{ post.imagehome}}" alt="{{ post.title | escape }}"></a>
       </div>
       {% endif %}
   {% endif %}
   <p>
-    {{ post.description }} 
-    <a href="{{ site.github.url }}{{ post.url }}">Read more</a>
+    {{ post.description }}
+    {% assign body_words = post.content | strip_html | number_of_words %}
+    {% assign teaser_words = post.description | number_of_words | plus: 3 %}
+    {% if body_words > teaser_words %}<a href="{{ site.github.url }}{{ post.url }}">Read more</a>{% endif %}
     <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> {{ post.date | date_to_string }} - <i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</span>
   </p>
 </div>
@@ -31,15 +33,11 @@ title: Home
 <!-- Pagination links -->
 {% if paginator.total_pages > 1 %}
 <div class="pagination">
-  {% if paginator.next_page %}
-    <a class="pagination-button pagination-active" href="{{ site.github.url }}{{ paginator.next_page_path }}" class="next">{{ site.data.settings.pagination.previous_page }}</a>
-  {% else %}
-    <span class="pagination-button">{{ site.data.settings.pagination.previous_page }}</span>
-  {% endif %}
   {% if paginator.previous_page %}
-    <a class="pagination-button pagination-active" href="{{ site.baseurl }}{{ paginator.previous_page_path }}">{{ site.data.settings.pagination.next_page }}</a>
-  {% else %}
-    <span class="pagination-button">{{ site.data.settings.pagination.next_page }}</span>
+    <a class="pagination-button pagination-active" href="{{ site.github.url }}{{ paginator.previous_page_path }}">&larr; {{ site.data.settings.pagination.next_page }}</a>
+  {% endif %}
+  {% if paginator.next_page %}
+    <a class="pagination-button pagination-active" href="{{ site.github.url }}{{ paginator.next_page_path }}">{{ site.data.settings.pagination.previous_page }} &rarr;</a>
   {% endif %}
 </div>
 {% endif %}

@@ -6,6 +6,9 @@ layout: default
   {{ page.title }}
 </h1>
 
+{% assign words = content | strip_html | number_of_words %}
+<span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> {{ page.date | date_to_string }} - <i class="fa fa-clock-o" aria-hidden="true"></i> {% if words < 180 %}less than 1 minute read{% elsif words < 360 %}1 minute read{% else %}{{ words | divided_by: 180 }} minute read{% endif %}</span>
+
 {% if page.image.path and page.image.path != site.default_image %}
   <img src="{{ site.github.url }}{{ page.image.path }}" alt="{{ page.image.alt | default: page.title | escape }}">
 {% endif %}
